@@ -1,0 +1,92 @@
+/* ===== EDUCATION SECTION ===== */
+#education { background: var(--bg-card); }
+
+.edu-card {
+  padding: 2rem 2.5rem; border-radius: var(--radius); position: relative;
+  overflow: hidden; display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: start;
+  margin-bottom: 2rem;
+}
+
+.edu-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: linear-gradient(180deg, var(--primary), var(--secondary)); border-radius: 3px;
+}
+
+.edu-icon-wrap {
+  width: 60px; height: 60px; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(0,245,255,0.15), rgba(124,58,237,0.15));
+  border: 1px solid rgba(0,245,255,0.25); display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem; flex-shrink: 0;
+}
+
+.edu-degree { font-family: 'Orbitron', monospace; font-size: 1.05rem; font-weight: 700; color: #fff; margin-bottom: 0.25rem; }
+.edu-school { color: var(--primary); font-weight: 600; font-size: 0.95rem; margin-bottom: 0.5rem; }
+
+.edu-meta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+.edu-meta span { display: flex; align-items: center; gap: 0.35rem; color: var(--text-muted); font-size: 0.82rem; }
+
+.coursework-title { font-size: 0.85rem; font-weight: 700; color: var(--text-secondary); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.75rem; margin-top: 1rem; }
+
+.coursework-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.course-pill {
+  background: rgba(0,245,255,0.06); border: 1px solid rgba(0,245,255,0.15);
+  border-radius: 6px; padding: 0.3rem 0.75rem; font-size: 0.78rem; color: var(--text-secondary); transition: var(--transition);
+}
+.course-pill:hover { border-color: var(--primary); color: var(--primary); background: rgba(0,245,255,0.1); }
+
+@media (max-width: 600px) { .edu-card { grid-template-columns: 1fr; gap: 1rem; padding: 1.5rem; } }
+
+/* ===== SKILLS SECTION ===== */
+#skills { background: var(--bg-dark); }
+
+.skills-tabs {
+  display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem;
+}
+
+.skill-tab {
+  background: transparent; border: 1px solid var(--border); color: var(--text-secondary);
+  padding: 0.6rem 1.5rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: var(--transition); font-family: inherit;
+}
+
+.skill-tab.active, .skill-tab:hover {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-color: transparent; color: #fff;
+  box-shadow: 0 0 20px rgba(0,245,255,0.3);
+}
+
+.skills-panel { display: none; }
+.skills-panel.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+
+.skill-card {
+  padding: 1.5rem; border-radius: var(--radius); position: relative;
+}
+
+.skill-card-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+.skill-emoji { font-size: 1.6rem; }
+.skill-name { font-weight: 700; font-size: 0.95rem; color: #fff; }
+.skill-sub { font-size: 0.78rem; color: var(--text-muted); }
+
+.skill-bar-wrap { margin-bottom: 0.4rem; }
+.skill-bar-label { display: flex; justify-content: space-between; margin-bottom: 0.4rem; }
+.skill-bar-label span:first-child { font-size: 0.82rem; color: var(--text-secondary); }
+.skill-bar-label span:last-child { font-size: 0.78rem; color: var(--primary); font-weight: 600; }
+.skill-bar-bg { height: 6px; background: rgba(255,255,255,0.05); border-radius: 3px; overflow: hidden; }
+.skill-bar-fill {
+  height: 100%; border-radius: 3px; width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  box-shadow: 0 0 10px rgba(0,245,255,0.4);
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tools-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.tool-chip {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: rgba(0,245,255,0.06); border: 1px solid rgba(0,245,255,0.15);
+  border-radius: 8px; padding: 0.5rem 0.85rem; font-size: 0.82rem; color: var(--text-secondary);
+  transition: var(--transition); cursor: default;
+}
+.tool-chip:hover { border-color: var(--primary); color: var(--primary); background: rgba(0,245,255,0.1); transform: translateY(-2px); }
+.tool-chip span:first-child { font-size: 1rem; }
+
+@media (max-width: 480px) { .skills-panel.active { grid-template-columns: 1fr; } }

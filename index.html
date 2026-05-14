@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Aleem | Game Developer & Software Engineer</title>
+  <meta name="description" content="Portfolio of Muhammad Aleem - CS student at UET Lahore specializing in Game Development, Unity, C++, C# and Web Technologies." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/education.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
+</head>
+<body>
+
+<!-- Animated grid background -->
+<div class="grid-bg"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">MA.</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero" class="active" id="nav-home">Home</a></li>
+    <li><a href="#about" id="nav-about">About</a></li>
+    <li><a href="#education" id="nav-education">Education</a></li>
+    <li><a href="#skills" id="nav-skills">Skills</a></li>
+    <li><a href="#projects" id="nav-projects">Projects</a></li>
+    <li><a href="#contact" id="nav-contact">Contact</a></li>
+    <li><a href="#animation" id="nav-animation">3D Art</a></li>
+    <li><a href="mailto:aleemsadaf1@gmail.com" class="nav-hire-btn" id="nav-hire">Hire Me</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="orb hero-orb-1"></div>
+  <div class="orb hero-orb-2"></div>
+  <div class="orb hero-orb-3"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <!-- LEFT -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="glow-dot"></div>
+          <span>Available for Internship</span>
+        </div>
+        <p class="hero-greeting">Hello, I am</p>
+        <h1 class="hero-name">
+          <span class="name-aleem">Muhammad<br/>Aleem</span>
+        </h1>
+        <div class="hero-title-wrap">
+          <div class="hero-title-line"></div>
+          <span class="hero-title">Game Developer &amp; Software Engineer</span>
+        </div>
+        <div class="hero-typed-wrap">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Passionate CS student at UET Lahore building interactive games, apps, and web experiences using Unity, C++, C#, and modern web technologies.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">2nd</div>
+            <div class="stat-label">Semester</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Languages</div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" id="btn-view-projects">🎮 View Projects</a>
+          <a href="#contact" class="btn btn-outline" id="btn-contact">Get In Touch</a>
+        </div>
+        <div class="hero-location">
+          📍 <span>UET Lahore</span>, Pakistan
+        </div>
+      </div>
+      <!-- RIGHT PHOTO -->
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <div class="hero-ring-2"></div>
+          <div class="hero-ring"><div class="ring-dot"></div></div>
+          <div class="hero-photo-frame">
+            <img src="photo.jpg" alt="Muhammad Aleem" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#00f5ff22,#7c3aed22)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:5rem;\'>🎮</div>'"/>
+          </div>
+          <div class="float-card float-card-1">
+            <span class="float-icon">🎮</span>
+            <div><div class="float-label">Unity Dev</div><div class="float-sub">C# &amp; Game Design</div></div>
+          </div>
+          <div class="float-card float-card-2">
+            <span class="float-icon">💻</span>
+            <div><div class="float-label">C++ / OOP</div><div class="float-sub">Data Structures</div></div>
+          </div>
+          <div class="float-card float-card-3">
+            <span class="float-icon">🌐</span>
+            <div><div class="float-label">Web Dev</div><div class="float-sub">HTML · CSS · JS</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="section-line"><span>◆</span></div>
+    </div>
+    <div class="about-grid">
+      <!-- LEFT card -->
+      <div class="about-card glass-card reveal-left">
+        <div class="about-avatar">
+          <img src="photo.jpg" alt="Muhammad Aleem" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#00f5ff33,#7c3aed33)';this.parentElement.innerHTML='<div style=\'font-size:3.5rem;display:flex;align-items:center;justify-content:center;height:100%;\'>🎮</div>'" />
+        </div>
+        <div class="about-name">Muhammad Aleem</div>
+        <div class="about-role">Game Developer &amp; Software Engineer</div>
+        <div class="about-divider"></div>
+        <ul class="about-contact-list">
+          <li>
+            <div class="contact-icon">📞</div>
+            <span>03318669335</span>
+          </li>
+          <li>
+            <div class="contact-icon purple">📧</div>
+            <a href="mailto:aleemsadaf1@gmail.com">aleemsadaf1@gmail.com</a>
+          </li>
+          <li>
+            <div class="contact-icon green">🐙</div>
+            <a href="https://github.com/aleemsadaf1-pixel" target="_blank">github.com/aleemsadaf1-pixel</a>
+          </li>
+          <li>
+            <div class="contact-icon">📍</div>
+            <span>UET Lahore, Pakistan</span>
+          </li>
+        </ul>
+      </div>
+      <!-- RIGHT info -->
+      <div class="reveal-right">
+        <div class="available-badge">
+          <div class="glow-dot"></div>
+          Open to Summer Internship (Paid or Unpaid)
+        </div>
+        <h3 class="about-heading">Motivated to <span>Build &amp; Create</span></h3>
+        <p class="about-text">
+          I'm a Computer Science student at UET Lahore pursuing a Bachelor of Gaming and Animation (BSGA). I'm passionate about building interactive applications, games, and digital experiences that solve real problems and entertain people.
+        </p>
+        <p class="about-text">
+          My journey into tech is fueled by curiosity — I love combining the logic of programming with the creativity of game design. Whether it's writing clean C++ code, crafting Unity game mechanics, or building responsive websites, I'm always pushing my limits.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon">🎮</span>
+            <div>
+              <div class="highlight-label">Game Development</div>
+              <div class="highlight-value">Unity, C#, Game Design</div>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">💻</span>
+            <div>
+              <div class="highlight-label">Software Engineering</div>
+              <div class="highlight-value">C++, OOP, Data Structures</div>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">🌐</span>
+            <div>
+              <div class="highlight-label">Web Development</div>
+              <div class="highlight-value">HTML, CSS, JavaScript</div>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">♟️</span>
+            <div>
+              <div class="highlight-label">Strategic Thinker</div>
+              <div class="highlight-value">Chess Player</div>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary" id="btn-about-contact">Let's Connect 🚀</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Education</div>
+      <h2 class="section-title">Academic Background</h2>
+      <div class="section-line"><span>🎓</span></div>
+    </div>
+    <div class="edu-card glass-card reveal">
+      <div class="edu-icon-wrap">🎓</div>
+      <div>
+        <div class="edu-degree">Bachelor of Gaming and Animation (BSGA)</div>
+        <div class="edu-school">University of Engineering &amp; Technology (UET), Lahore</div>
+        <div class="edu-meta">
+          <span>📅 2023 – Present</span>
+          <span>📌 2nd Semester (In Progress)</span>
+          <span><span class="badge badge-cyan">Full-time</span></span>
+        </div>
+        <div class="coursework-title">Relevant Coursework</div>
+        <div class="coursework-grid">
+          <span class="course-pill">Programming Fundamentals</span>
+          <span class="course-pill">Object-Oriented Programming</span>
+          <span class="course-pill">Data Structures</span>
+          <span class="course-pill">Database Systems</span>
+          <span class="course-pill">Game Design Principles</span>
+          <span class="course-pill">Computer Graphics</span>
+          <span class="course-pill">Linear Algebra</span>
+          <span class="course-pill">Discrete Mathematics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Technical Skills</div>
+      <h2 class="section-title">My Tech Stack</h2>
+      <div class="section-line"><span>⚡</span></div>
+    </div>
+    <div class="skills-tabs">
+      <button class="skill-tab active" data-tab="languages" id="tab-languages">Languages</button>
+      <button class="skill-tab" data-tab="gamedev" id="tab-gamedev">Game Dev</button>
+      <button class="skill-tab" data-tab="web" id="tab-web">Web</button>
+      <button class="skill-tab" data-tab="tools" id="tab-tools">Tools</button>
+    </div>
+
+    <!-- Languages -->
+    <div class="skills-panel active" id="panel-languages">
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">⚡</span>
+          <div><div class="skill-name">C++</div><div class="skill-sub">Primary Language</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>75%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🎮</span>
+          <div><div class="skill-name">C#</div><div class="skill-sub">Unity Scripting</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>70%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🐍</span>
+          <div><div class="skill-name">Python</div><div class="skill-sub">Scripting &amp; Automation</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>55%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="55"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🗄️</span>
+          <div><div class="skill-name">SQL</div><div class="skill-sub">Database Queries</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>60%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="60"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Dev -->
+    <div class="skills-panel" id="panel-gamedev">
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🕹️</span>
+          <div><div class="skill-name">Unity Engine</div><div class="skill-sub">2D &amp; 3D Games</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>72%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="72"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🎨</span>
+          <div><div class="skill-name">Game Design</div><div class="skill-sub">Mechanics &amp; Level Design</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>65%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="65"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🔊</span>
+          <div><div class="skill-name">Physics &amp; Animation</div><div class="skill-sub">Unity Physics System</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>60%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="60"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🌐</span>
+          <div><div class="skill-name">OOP Concepts</div><div class="skill-sub">Design Patterns</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>70%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Web -->
+    <div class="skills-panel" id="panel-web">
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🌐</span>
+          <div><div class="skill-name">HTML5</div><div class="skill-sub">Semantic Markup</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>80%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🎨</span>
+          <div><div class="skill-name">CSS3</div><div class="skill-sub">Animations &amp; Layouts</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>75%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+      <div class="skill-card glass-card reveal">
+        <div class="skill-card-header">
+          <span class="skill-emoji">⚡</span>
+          <div><div class="skill-name">JavaScript</div><div class="skill-sub">Interactivity &amp; Logic</div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>65%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="65"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <div class="skills-panel" id="panel-tools">
+      <div class="skill-card glass-card reveal" style="grid-column:1/-1">
+        <div class="skill-card-header">
+          <span class="skill-emoji">🛠️</span>
+          <div><div class="skill-name">Tools &amp; Software</div><div class="skill-sub">My development toolkit</div></div>
+        </div>
+        <div class="tools-grid">
+          <div class="tool-chip"><span>🖥️</span><span>Visual Studio</span></div>
+          <div class="tool-chip"><span>📝</span><span>VS Code</span></div>
+          <div class="tool-chip"><span>🕹️</span><span>Unity Hub</span></div>
+          <div class="tool-chip"><span>🐙</span><span>Git &amp; GitHub</span></div>
+          <div class="tool-chip"><span>🗄️</span><span>MySQL</span></div>
+          <div class="tool-chip"><span>🎨</span><span>Photoshop</span></div>
+          <div class="tool-chip"><span>🔧</span><span>Blender</span></div>
+          <div class="tool-chip"><span>🤖</span><span>AI Tools</span></div>
+          <div class="tool-chip"><span>💾</span><span>Firebase</span></div>
+          <div class="tool-chip"><span>📋</span><span>Trello</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Projects</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <div class="section-line"><span>🚀</span></div>
+    </div>
+    <div class="projects-filter">
+      <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+      <button class="filter-btn" data-filter="game" id="filter-game">🎮 Games</button>
+      <button class="filter-btn" data-filter="web" id="filter-web">🌐 Web</button>
+      <button class="filter-btn" data-filter="cpp" id="filter-cpp">⚡ C++</button>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card glass-card reveal" data-category="game">
+        <div class="project-banner">
+          <div class="project-banner-bg"></div>
+          <div class="project-banner-icon">🏃</div>
+          <div class="project-banner-glow"></div>
+          <div class="project-cat-badge"><span class="badge badge-cyan">Unity</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Endless Runner Game</div>
+          <p class="project-desc">A fast-paced 2D endless runner built in Unity with procedural level generation, increasing difficulty, and power-up system.</p>
+          <div class="project-tags">
+            <span class="project-tag">Unity</span>
+            <span class="project-tag">C#</span>
+            <span class="project-tag">2D Physics</span>
+          </div>
+          <ul class="project-feats">
+            <li>Procedural obstacle generation</li>
+            <li>Increasing speed &amp; difficulty curve</li>
+            <li>Coin &amp; power-up collectibles</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card glass-card reveal" data-category="cpp">
+        <div class="project-banner" style="background:linear-gradient(135deg,rgba(245,158,11,0.1),rgba(16,185,129,0.1))">
+          <div class="project-banner-bg"></div>
+          <div class="project-banner-icon">🏨</div>
+          <div class="project-banner-glow" style="background:radial-gradient(circle at center,rgba(245,158,11,0.15),transparent 70%)"></div>
+          <div class="project-cat-badge"><span class="badge badge-amber">C++</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Hotel Management System</div>
+          <p class="project-desc">A console-based hotel management application using OOP principles — handles room booking, billing, and customer records.</p>
+          <div class="project-tags">
+            <span class="project-tag">C++</span>
+            <span class="project-tag">OOP</span>
+            <span class="project-tag">File I/O</span>
+          </div>
+          <ul class="project-feats">
+            <li>Room booking &amp; availability check</li>
+            <li>Customer record management</li>
+            <li>Automated billing system</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card glass-card reveal" data-category="web">
+        <div class="project-banner" style="background:linear-gradient(135deg,rgba(124,58,237,0.1),rgba(0,245,255,0.1))">
+          <div class="project-banner-bg"></div>
+          <div class="project-banner-icon">🌐</div>
+          <div class="project-banner-glow" style="background:radial-gradient(circle at center,rgba(124,58,237,0.15),transparent 70%)"></div>
+          <div class="project-cat-badge"><span class="badge badge-purple">Web</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Portfolio Website</div>
+          <p class="project-desc">This very portfolio — a modern, dark-themed website with smooth animations, CSS glassmorphism, and fully responsive design.</p>
+          <div class="project-tags">
+            <span class="project-tag">HTML5</span>
+            <span class="project-tag">CSS3</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <ul class="project-feats">
+            <li>Glassmorphism dark UI</li>
+            <li>Scroll reveal animations</li>
+            <li>Fully mobile responsive</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card glass-card reveal" data-category="game">
+        <div class="project-banner" style="background:linear-gradient(135deg,rgba(16,185,129,0.1),rgba(0,245,255,0.1))">
+          <div class="project-banner-bg"></div>
+          <div class="project-banner-icon">🧩</div>
+          <div class="project-banner-glow" style="background:radial-gradient(circle at center,rgba(16,185,129,0.15),transparent 70%)"></div>
+          <div class="project-cat-badge"><span class="badge badge-green">Unity</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Puzzle Platformer</div>
+          <p class="project-desc">A puzzle-based platformer featuring physics-driven mechanics, interactive triggers, and multi-level design built in Unity 2D.</p>
+          <div class="project-tags">
+            <span class="project-tag">Unity</span>
+            <span class="project-tag">C#</span>
+            <span class="project-tag">Level Design</span>
+          </div>
+          <ul class="project-feats">
+            <li>Physics-based puzzle mechanics</li>
+            <li>5+ handcrafted levels</li>
+            <li>Interactive environment objects</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card glass-card reveal" data-category="cpp">
+        <div class="project-banner" style="background:linear-gradient(135deg,rgba(0,245,255,0.08),rgba(245,158,11,0.08))">
+          <div class="project-banner-bg"></div>
+          <div class="project-banner-icon">🎓</div>
+          <div class="project-banner-glow"></div>
+          <div class="project-cat-badge"><span class="badge badge-cyan">C++</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Student Record System</div>
+          <p class="project-desc">A C++ console application to manage student data — add, search, update, and delete records stored via file handling.</p>
+          <div class="project-tags">
+            <span class="project-tag">C++</span>
+            <span class="project-tag">File Handling</span>
+            <span class="project-tag">Data Structures</span>
+          </div>
+          <ul class="project-feats">
+            <li>CRUD operations on student data</li>
+            <li>Search &amp; sort by name/ID</li>
+            <li>Persistent file-based storage</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Experience</div>
+      <h2 class="section-title">My Journey</h2>
+      <div class="section-line"><span>🛤️</span></div>
+    </div>
+    <div class="exp-timeline">
+      <div class="exp-item reveal">
+        <div class="exp-dot-wrap"><div class="exp-dot"></div></div>
+        <div class="exp-card glass-card">
+          <div class="exp-role">Freelance Game Developer</div>
+          <div class="exp-company">Self-Employed / Personal Projects</div>
+          <div class="exp-meta">
+            <span>📅 2023 – Present</span>
+            <span>🌍 Remote</span>
+            <span><span class="badge badge-cyan">Active</span></span>
+          </div>
+          <ul class="exp-feats">
+            <li>Developed multiple Unity-based game prototypes</li>
+            <li>Implemented game mechanics using C# scripting</li>
+            <li>Built and shipped complete projects from concept to release</li>
+            <li>Collaborated on open-source game projects on GitHub</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-dot-wrap"><div class="exp-dot" style="background:var(--secondary);box-shadow:0 0 15px var(--secondary)"></div></div>
+        <div class="exp-card glass-card">
+          <div class="exp-role">CS Student &amp; Self-Learner</div>
+          <div class="exp-company">UET Lahore — BSGA Program</div>
+          <div class="exp-meta">
+            <span>📅 2023 – Present</span>
+            <span>📍 Lahore, Pakistan</span>
+            <span><span class="badge badge-purple">In Progress</span></span>
+          </div>
+          <ul class="exp-feats">
+            <li>Studying Programming Fundamentals, OOP, Data Structures, and DB Systems</li>
+            <li>Constantly building projects to apply classroom knowledge</li>
+            <li>Exploring game physics, animations, and interactive systems</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3D ANIMATION ===== -->
+<section id="animation">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">3D Animation</div>
+      <h2 class="section-title">Blender Creations</h2>
+      <div class="section-line"><span>🎨</span></div>
+    </div>
+
+    <div class="anim-intro">
+      <!-- LEFT: text + stats -->
+      <div class="anim-intro-text reveal-left">
+        <h3>Bringing Ideas to Life in <span>3D</span></h3>
+        <p>
+          Alongside coding and game development, I explore the world of 3D art using <strong style="color:var(--accent)">Blender</strong>. From modeling and texturing to lighting and rendering, I craft detailed 3D scenes and assets that could be used directly in games or as standalone artwork.
+        </p>
+        <p>
+          My 3D work focuses on stylized environments, character props, and architectural visualization — always experimenting with materials, shaders, and camera composition to create visually striking renders.
+        </p>
+        <div class="anim-stats">
+          <div class="anim-stat">
+            <div class="anim-stat-num">10+</div>
+            <div class="anim-stat-label">3D Models</div>
+          </div>
+          <div class="anim-stat">
+            <div class="anim-stat-num">3+</div>
+            <div class="anim-stat-label">Full Scenes</div>
+          </div>
+          <div class="anim-stat">
+            <div class="anim-stat-num">Cycles</div>
+            <div class="anim-stat-label">Render Engine</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: tool skills -->
+      <div class="anim-tools-wrap reveal-right">
+        <div class="anim-tool-item glass-card">
+          <span class="anim-tool-icon">🟠</span>
+          <div style="flex:1">
+            <div class="anim-tool-name">Blender</div>
+            <div class="anim-tool-desc">Modeling, Rigging, Rendering</div>
+            <div class="anim-bar-bg"><div class="anim-bar-fill" data-width="70"></div></div>
+          </div>
+        </div>
+        <div class="anim-tool-item glass-card">
+          <span class="anim-tool-icon">💡</span>
+          <div style="flex:1">
+            <div class="anim-tool-name">Lighting &amp; Shading</div>
+            <div class="anim-tool-desc">HDRI, PBR Materials, Cycles</div>
+            <div class="anim-bar-bg"><div class="anim-bar-fill" data-width="65"></div></div>
+          </div>
+        </div>
+        <div class="anim-tool-item glass-card">
+          <span class="anim-tool-icon">🎬</span>
+          <div style="flex:1">
+            <div class="anim-tool-name">Animation</div>
+            <div class="anim-tool-desc">Keyframes, NLA Editor</div>
+            <div class="anim-bar-bg"><div class="anim-bar-fill" data-width="55"></div></div>
+          </div>
+        </div>
+        <div class="anim-tool-item glass-card">
+          <span class="anim-tool-icon">🎨</span>
+          <div style="flex:1">
+            <div class="anim-tool-name">Texture Painting</div>
+            <div class="anim-tool-desc">UV Unwrapping, Substance workflow</div>
+            <div class="anim-bar-bg"><div class="anim-bar-fill" data-width="55"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="section-line"><span>💬</span></div>
+    </div>
+    <div class="contact-grid">
+      <!-- LEFT info -->
+      <div class="reveal-left">
+        <h3 class="contact-info-title">Let's Work Together</h3>
+        <p class="contact-info-text">
+          I'm actively looking for internship opportunities in Game Development, Software Development, or Animation. Feel free to reach out — I'd love to connect!
+        </p>
+        <div class="contact-items">
+          <a href="tel:+923318669335" class="contact-item glass-card">
+            <div class="contact-item-icon ci-cyan">📞</div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value">+92 331 8669335</div>
+            </div>
+          </a>
+          <a href="mailto:aleemsadaf1@gmail.com" class="contact-item glass-card">
+            <div class="contact-item-icon ci-purple">📧</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">aleemsadaf1@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://github.com/aleemsadaf1-pixel" target="_blank" class="contact-item glass-card">
+            <div class="contact-item-icon ci-green">🐙</div>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-value">aleemsadaf1-pixel</div>
+            </div>
+          </a>
+        </div>
+        <div class="social-title">Find me on</div>
+        <div class="social-links">
+          <a href="https://github.com/aleemsadaf1-pixel" target="_blank" class="social-link sl-github" title="GitHub">🐙</a>
+          <a href="mailto:aleemsadaf1@gmail.com" class="social-link sl-email" title="Email">📧</a>
+        </div>
+      </div>
+      <!-- RIGHT form -->
+      <div class="reveal-right">
+        <div class="contact-form-card glass-card">
+          <div class="contact-form-title">Send Me a Message 🚀</div>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fname">First Name</label>
+                <input type="text" id="fname" class="form-input" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lname">Last Name</label>
+                <input type="text" id="lname" class="form-input" placeholder="Doe" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="femail">Email Address</label>
+              <input type="email" id="femail" class="form-input" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fsubject">Subject</label>
+              <input type="text" id="fsubject" class="form-input" placeholder="Internship Opportunity" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fmessage">Message</label>
+              <textarea id="fmessage" class="form-textarea" placeholder="Tell me about the opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="btn-form-submit">
+              <span>Send Message</span> <span>✉️</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOFT SKILLS ===== -->
+<section id="softskills">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Soft Skills</div>
+      <h2 class="section-title">Beyond Code</h2>
+      <div class="section-line"><span>✨</span></div>
+    </div>
+    <div class="softskills-grid">
+      <div class="softskill-card glass-card reveal">
+        <span class="softskill-icon">🧠</span>
+        <div class="softskill-name">Problem Solver</div>
+        <div class="softskill-desc">I break down complex problems into manageable steps and find elegant solutions.</div>
+      </div>
+      <div class="softskill-card glass-card reveal">
+        <span class="softskill-icon">🤝</span>
+        <div class="softskill-name">Team Player</div>
+        <div class="softskill-desc">I collaborate effectively, communicate clearly, and support teammates to reach shared goals.</div>
+      </div>
+      <div class="softskill-card glass-card reveal">
+        <span class="softskill-icon">📚</span>
+        <div class="softskill-name">Fast Learner</div>
+        <div class="softskill-desc">New technologies and frameworks don't intimidate me — I pick them up quickly and apply them.</div>
+      </div>
+      <div class="softskill-card glass-card reveal">
+        <span class="softskill-icon">🎯</span>
+        <div class="softskill-name">Goal-Oriented</div>
+        <div class="softskill-desc">I set clear objectives and stay focused, delivering results on time with quality.</div>
+      </div>
+      <div class="softskill-card glass-card reveal">
+        <span class="softskill-icon">💡</span>
+        <div class="softskill-name">Creative Thinker</div>
+        <div class="softskill-desc">I bring fresh ideas and creative approaches to every project I work on.</div>
+      </div>
+      <div class="softskill-card glass-card chess-card reveal" style="grid-column:span 2">
+        <span class="chess-icon">♟️</span>
+        <div>
+          <div class="chess-title">Chess Player</div>
+          <div class="chess-desc">Chess has sharpened my strategic thinking, patience, and ability to anticipate outcomes — skills I bring directly into software architecture and game design. I enjoy the deep tactical planning it requires.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-logo">MA.</div>
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://github.com/aleemsadaf1-pixel" target="_blank" title="GitHub">🐙</a>
+      <a href="mailto:aleemsadaf1@gmail.com" title="Email">📧</a>
+      <a href="tel:+923318669335" title="Phone">📞</a>
+    </div>
+    <div class="footer-copy">
+      &copy; 2025 Muhammad Aleem. Built with ❤️ &amp; lots of ☕ | UET Lahore, Pakistan
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top button -->
+<button id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ---- Navbar scroll effect ----
+const navbar = document.getElementById('navbar');
+const scrollTopBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+  scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  updateActiveNav();
+});
+
+scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ---- Hamburger menu ----
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navLinks.classList.remove('open');
+  });
+});
+
+// ---- Active nav highlighting ----
+const sections = ['hero','about','education','skills','projects','experience','animation','contact','softskills'];
+const navMap = { hero:'nav-home', about:'nav-about', education:'nav-education', skills:'nav-skills', projects:'nav-projects', experience:'nav-projects', animation:'nav-animation', contact:'nav-contact', softskills:'nav-contact' };
+function updateActiveNav() {
+  let current = 'hero';
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 120) current = id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const activeEl = document.getElementById(navMap[current]);
+  if (activeEl) activeEl.classList.add('active');
+}
+
+// ---- Typed text effect ----
+const phrases = ['Game Developer 🎮', 'Unity Enthusiast 🕹️', 'C++ Programmer ⚡', 'CS Student at UET 🎓', 'Creative Problem Solver 💡'];
+let pIdx = 0, cIdx = 0, deleting = false;
+const typedEl = document.getElementById('typed-text');
+function typeLoop() {
+  const phrase = phrases[pIdx];
+  if (!deleting) {
+    typedEl.textContent = phrase.substring(0, cIdx + 1);
+    cIdx++;
+    if (cIdx === phrase.length) { deleting = true; setTimeout(typeLoop, 2000); return; }
+  } else {
+    typedEl.textContent = phrase.substring(0, cIdx - 1);
+    cIdx--;
+    if (cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; }
+  }
+  setTimeout(typeLoop, deleting ? 60 : 100);
+}
+typeLoop();
+
+// ---- Scroll reveal ----
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+
+// ---- Skill bars animation ----
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.width = bar.getAttribute('data-width') + '%';
+      });
+      barObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skills-panel').forEach(p => barObserver.observe(p));
+
+// ---- Anim bars (Blender section) ----
+const animBarObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.anim-bar-fill').forEach(bar => {
+        bar.style.width = bar.getAttribute('data-width') + '%';
+      });
+      animBarObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+const animSection = document.getElementById('animation');
+if (animSection) animBarObserver.observe(animSection);
+
+// ---- Skills tabs ----
+document.querySelectorAll('.skill-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.skill-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.skills-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    const panel = document.getElementById('panel-' + tab.getAttribute('data-tab'));
+    if (panel) {
+      panel.classList.add('active');
+      panel.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.width = '0%';
+        setTimeout(() => { bar.style.width = bar.getAttribute('data-width') + '%'; }, 100);
+      });
+    }
+  });
+});
+
+// ---- Project filter ----
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.getAttribute('data-filter');
+    document.querySelectorAll('.project-card').forEach(card => {
+      const cat = card.getAttribute('data-category');
+      card.style.display = (filter === 'all' || cat === filter) ? '' : 'none';
+    });
+  });
+});
+
+// ---- Contact form ----
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('btn-form-submit');
+  btn.innerHTML = '<span>Sending...</span> <span>⏳</span>';
+  btn.disabled = true;
+  setTimeout(() => {
+    document.getElementById('formSuccess').style.display = 'block';
+    btn.innerHTML = '<span>Send Message</span> <span>✉️</span>';
+    btn.disabled = false;
+    this.reset();
+  }, 1500);
+});
+</script>
+</body>
+</html>
+
+
+
